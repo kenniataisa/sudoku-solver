@@ -89,7 +89,7 @@ Sudoku resolvido:
 ## Estrutura do projeto
 
 ```text
-sudoku-sat/
+sudoku-solver/
 │
 ├── solucionador.py
 └── README.md
