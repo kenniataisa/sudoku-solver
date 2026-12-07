@@ -47,28 +47,20 @@ Se não houver uma combinação válida, o programa informa que o Sudoku não po
 ### 1. Clonar o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/kenniataisa/sudoku-solver.git
 ```
 
-### 2. Acessar a pasta do projeto
-
-```bash
-cd NOME_DO_REPOSITORIO
-```
-
-### 3. Instalar a dependência
+### 2. Instalar a dependência
 
 ```bash
 pip install python-sat
 ```
 
-### 4. Executar o programa
+### 3. Executar o programa
 
 ```bash
-python sudoku.py
+python solucionador.py
 ```
-
-Substitua `sudoku.py` pelo nome do arquivo Python utilizado no projeto, caso seja diferente.
 
 ## Entrada e saída
 
@@ -99,7 +91,7 @@ Sudoku resolvido:
 ```text
 sudoku-sat/
 │
-├── sudoku.py
+├── solucionador.py
 └── README.md
 ```
 
