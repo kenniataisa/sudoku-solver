@@ -6,7 +6,7 @@ Desenvolver um programa capaz de resolver automaticamente um tabuleiro de Sudoku
 
 Acesse a interface web do projeto hospedada na Vercel para visualizar o mapeamento de variáveis SAT e testar a resolução do tabuleiro diretamente no navegador:
 
-🔗 Acessar Sudoku SAT Solver Online
+**[Acessar Sudoku SAT Solver Online](https://sudoku-solver-frontend-1htd-gold.vercel.app)**
 
 ## Tecnologias utilizadas
 
