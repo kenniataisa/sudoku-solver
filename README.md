@@ -2,6 +2,12 @@
 
 Desenvolver um programa capaz de resolver automaticamente um tabuleiro de Sudoku 9x9, respeitando os números já preenchidos e todas as regras do jogo.
 
+## Demonstração Interativa
+
+Acesse a interface web do projeto hospedada na Vercel para visualizar o mapeamento de variáveis SAT e testar a resolução do tabuleiro diretamente no navegador:
+
+🔗 Acessar Sudoku SAT Solver Online
+
 ## Tecnologias utilizadas
 
 - **Python 3:** linguagem utilizada na implementação.
